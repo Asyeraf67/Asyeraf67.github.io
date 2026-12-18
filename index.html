@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Asyraf — SOC Analyst Career e-Portfolio</title>
+  <meta name="description" content="Career e-portfolio of Muhammad Asyraf Abd Malek, Computer Network Security student at UniSZA working towards a SOC Analyst career." />
+  <meta name="theme-color" content="#F4F1EA" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2316181D'/><text x='50' y='68' font-size='54' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%23F4F1EA'>A</text><circle cx='82' cy='18' r='10' fill='%23D9480F'/></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation">Menu</button>
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="side">
+    <a href="#top" class="brand">
+      <span class="brand-mark">A</span>
+      <span class="brand-name">Muhammad Asyraf<small>SOC analyst in training</small></span>
+    </a>
+    <nav>
+      <a href="#top"><span>00</span>Profile</a>
+      <a href="#background"><span>a</span>Background</a>
+      <a href="#projects"><span>↳</span>Projects</a>
+      <a href="#careers"><span>b</span>Career exploration</a>
+      <a href="#selected"><span>c</span>Selected career</a>
+      <a href="#future"><span>d</span>Future prospects</a>
+      <a href="#skills"><span>e</span>Skills &amp; gaps</a>
+      <a href="#plan"><span>f</span>Development plan</a>
+      <a href="#reflection"><span>g</span>Reflection</a>
+      <a href="#evidence"><span>h</span>Evidence</a>
+      <a href="#contact"><span>@</span>Contact</a>
+    </nav>
+    <div class="side-foot">CSA30203 · Individual e-Portfolio<br /><b>Target role:</b> SOC Analyst</div>
+  </aside>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="status"><i></i>Open to cybersecurity internships</span>
+          <h1>
+            <span class="line"><span>Watching the</span></span>
+            <span class="line"><span><em>logs</em> so you</span></span>
+            <span class="line"><span>don't have to.</span></span>
+          </h1>
+          <p class="role">I'm <b>Muhammad Asyraf</b>, a Computer Network Security student at UniSZA building a SIEM lab with Splunk and Snort, and training to become a <b>SOC Analyst</b>.</p>
+          <div class="cta">
+            <a href="#projects" class="btn btn-ink">See CyberShield →</a>
+            <a href="#careers" class="btn btn-line">Read my career plan</a>
+          </div>
+        </div>
+        <div class="rv">
+          <div class="term">
+            <div class="term-bar"><i></i><i></i><i></i><span>cybershield — splunk search</span></div>
+            <div class="term-body" id="termBody">
+              <div class="ln"><span class="t-dim">$</span> index=ids sourcetype=snort | stats count by alert</div>
+              <div class="ln t-dim">-- streaming events from lab network 192.168.56.0/24 --</div>
+              <div class="ln"><span class="t-cy">10:42:07</span> <span class="t-ok">[INFO]</span> forwarder connected: WIN-SRV01</div>
+              <div class="ln"><span class="t-cy">10:42:19</span> <span class="t-warn">[WARN]</span> snort: TCP SYN sweep 192.168.56.10 → .20</div>
+              <div class="ln"><span class="t-cy">10:42:20</span> <span class="t-warn">[WARN]</span> snort: 1,024 ports probed in 6s</div>
+              <div class="ln"><span class="t-cy">10:42:21</span> <span class="t-crit">[ALERT]</span> correlation: PORT_SCAN_DETECTED</div>
+              <div class="ln"><span class="t-cy">10:45:03</span> <span class="t-warn">[WARN]</span> winlog 4625: failed logon ×18 (admin)</div>
+              <div class="ln"><span class="t-cy">10:45:04</span> <span class="t-crit">[ALERT]</span> correlation: BRUTE_FORCE_LOGIN</div>
+              <div class="ln"><span class="t-cy">10:45:05</span> <span class="t-ok">[TRIAGE]</span> ticket opened → analyst on shift <span class="cursor"></span></div>
+            </div>
+          </div>
+          <p class="term-note">Simulated feed showing the scenarios my CyberShield lab is built to detect.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== a) BACKGROUND ===== -->
+    <section id="background">
+      <div class="wrap">
+        <div class="head rv">
+          <p class="kicker">a · Academic background, interests &amp; career direction</p>
+          <h2 class="h2">From the coffee bar<br />to the <em>SOC floor</em>.</h2>
+        </div>
+
+        <div class="about">
+          <figure class="photo rv">
+            <div class="photo-frame"><img src="images/portrait.jpg" alt="Portrait of Muhammad Asyraf Abd Malek" width="243" height="303" /></div>
+            <figcaption><b>Muhammad Asyraf Bin Abd Malek</b>Petaling Jaya, Selangor</figcaption>
+          </figure>
+          <div class="rv">
+            <p class="lead">Before I studied security, I worked behind a KFC counter and a Zus Coffee bar: following SOPs to the letter, staying calm through rush hour and getting every order right. Now I'm applying that same discipline to security monitoring, where the "orders" are alerts and getting one wrong matters a lot more.</p>
+            <dl class="facts">
+              <div><dt>Academic background</dt><dd>Bachelor of Computer Science (Computer Network Security) Hons, UniSZA, Oct 2024 – present, CGPA 2.91. Diploma in Informatics and Computing, UniSZA, 2021 – 2024, CGPA 3.22.</dd></div>
+              <div><dt>Core coursework</dt><dd>Network Security, Penetration Testing, Cryptography, Operating Systems, Database, Network Technology, Wireless Communication.</dd></div>
+              <div><dt>Computing interests</dt><dd>Security monitoring, intrusion detection, log analysis and how attacks look from the defender's side.</dd></div>
+              <div><dt>Technical skills</dt><dd>Splunk, Snort, Kali Linux, Windows Server, Oracle database, NetBeans (Java), Microsoft Office, Adobe Premiere Pro.</dd></div>
+              <div><dt>Personal skills</dt><dd>Confidence, teamwork, communication, collaboration, creativity; following SOPs under time pressure.</dd></div>
+              <div><dt>Work that interests me</dt><dd>Investigating what happened and why: watching a dashboard, spotting something wrong, and following the evidence.</dd></div>
+              <div><dt>Initial career aspiration</dt><dd>Start as a Tier 1 SOC Analyst, then grow into incident response.</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="stats rv">
+          <div class="stat"><div class="n"><span class="count" data-to="4">0</span></div><div class="l">Components in my SIEM lab</div></div>
+          <div class="stat"><div class="n"><span class="count" data-to="7">0</span></div><div class="l">Security &amp; systems core courses</div></div>
+          <div class="stat"><div class="n"><span class="count" data-to="3">0</span></div><div class="l">Google AI certificates, Nov 2026</div></div>
+          <div class="stat"><div class="n"><span class="count" data-to="12">0</span><small>mo</small></div><div class="l">Front-line service work</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects">
+      <div class="wrap">
+        <div class="head rv">
+          <p class="kicker">Projects</p>
+          <h2 class="h2">Built to <em>detect</em>.</h2>
+          <p class="dek">My degree final year project is a working SOC in miniature.</p>
+        </div>
+
+        <article class="proj rv">
+          <div class="proj-top">
+            <div>
+              <span class="tag">Degree final year project · In progress</span>
+              <h3>CyberShield</h3>
+              <p class="sub">A SIEM-based incident detection and response lab using Splunk, Snort, Kali Linux and Windows Server.</p>
+              <ol class="objectives">
+                <li>Design and develop an integrated SIEM security monitoring platform with Splunk, Snort and Windows Server in a virtual environment.</li>
+                <li>Implement security event collection, correlation rules and a centralised dashboard that detects port scanning and brute-force logins.</li>
+                <li>Evaluate how well the platform detects the chosen attacks, using detection rate, false-positive rate and detection latency.</li>
+              </ol>
+            </div>
+            <dl class="proj-meta">
+              <div><dt>Type</dt><dd>Solo final year project</dd></div>
+              <div><dt>Environment</dt><dd>Virtualised lab</dd></div>
+              <div><dt>Measures</dt><dd>Detection rate · False positives · Latency</dd></div>
+            </dl>
+          </div>
+          <div class="lab">
+            <p class="lab-title">Lab architecture · how an attack becomes an alert</p>
+            <div class="flow">
+              <span class="packet" aria-hidden="true"></span>
+              <div class="node n1"><span class="role-k">Attacker</span><b>Kali Linux</b><small>Runs port scans and brute-force login attempts</small></div>
+              <div class="node n2"><span class="role-k">Target</span><b>Windows Server</b><small>Produces security event logs (e.g. failed logons)</small></div>
+              <div class="node n3"><span class="role-k">Sensor</span><b>Snort IDS</b><small>Inspects network traffic and raises alerts</small></div>
+              <div class="node n4"><span class="role-k">Brain</span><b>Splunk SIEM</b><small>Collects, correlates and visualises on one dashboard</small></div>
+            </div>
+            <div class="scen">
+              <div><b>Scenario 1</b>Port scanning from the attacker machine</div>
+              <div><b>Scenario 2</b>Brute-force login against Windows Server</div>
+              <div><b>Output</b>Correlated alert on a central dashboard</div>
+            </div>
+          </div>
+          <div class="proj-foot">
+            <div class="chips"><span>Splunk</span><span>SPL</span><span>Snort</span><span>Kali Linux</span><span>Windows Server</span><span>Virtualisation</span></div>
+            <span>Results will be added once evaluation is complete.</span>
+          </div>
+        </article>
+
+        <article class="proj rv">
+          <div class="proj-top">
+            <div>
+              <span class="tag teal">Diploma final year project · Oct 2022 – Feb 2023</span>
+              <h3>Book Donation Fund Management System</h3>
+              <p class="sub">A web-based system to manage book donations and funds.</p>
+              <ol class="objectives">
+                <li>Designed a web-based book donation fund management system.</li>
+                <li>Developed it with a focus on being user-friendly.</li>
+                <li>Tested and evaluated its functionality and ease of use.</li>
+              </ol>
+            </div>
+            <dl class="proj-meta">
+              <div><dt>Type</dt><dd>Solo final year project</dd></div>
+              <div><dt>Focus</dt><dd>Usability</dd></div>
+              <div><dt>Relevance</dt><dd>Data handling &amp; user accounts</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== b) CAREERS ===== -->
+    <section id="careers">
+      <div class="wrap">
+        <div class="head rv">
+          <p class="kicker">b · Career exploration</p>
+          <h2 class="h2">Three ways to<br /><em>defend</em> a network.</h2>
+          <p class="dek">Built from real Malaysian job advertisements and official certification sources. Numbers in brackets point to <a href="#evidence" class="link">section h</a>.</p>
+        </div>
+
+        <div class="careers rv">
+          <article class="career pick">
+            <span class="pick-badge">Selected</span>
+            <span class="num">01</span>
+            <h3>SOC Analyst</h3>
+            <dl>
+              <div><dt>Main responsibilities</dt><dd>Monitor, triage and investigate security alerts; run playbooks; reduce false positives; escalate real incidents. Often 24×7, "eyes on glass". <cite>[2][4]</cite></dd></div>
+              <div><dt>Technical skills</dt><dd>SIEM (Splunk, Microsoft Sentinel, QRadar), IDS/IPS, EDR, Windows and Linux, MITRE ATT&amp;CK, basic Python or PowerShell. <cite>[1][2]</cite></dd></div>
+              <div><dt>Personal skills</dt><dd>Attention to detail over long shifts, calm under pressure, clear written reports, teamwork.</dd></div>
+              <div><dt>Certifications</dt><dd>CompTIA Security+, CySA+, Microsoft SC-200; Splunk Core Certified User as a tool-specific start. <cite>[2][18][19]</cite></dd></div>
+              <div><dt>Industries</dt><dd>Managed security providers, telcos, banks, IT outsourcing, government.</dd></div>
+              <div><dt>Career progression</dt><dd>Intern → Tier 1 Analyst → Tier 2 Analyst → Tier 3 / Senior → SOC Lead. <cite>[3][7][8]</cite></dd></div>
+            </dl>
+          </article>
+          <article class="career">
+            <span class="num">02</span>
+            <h3>Digital Forensics &amp; Incident Response Analyst</h3>
+            <dl>
+              <div><dt>Main responsibilities</dt><dd>Acquire evidence from computers and mobile devices with chain of custody; analyse disk, memory, network packets and log files after an incident. <cite>[11][12][13]</cite></dd></div>
+              <div><dt>Technical skills</dt><dd>Forensic tools (EnCase, Magnet AXIOM, Volatility), memory and network forensics, Python or PowerShell. <cite>[10][11]</cite></dd></div>
+              <div><dt>Personal skills</dt><dd>Patience, careful documentation, explaining findings to non-technical people.</dd></div>
+              <div><dt>Certifications</dt><dd>CHFI, CDFE, CFCE or GCFE are valued. <cite>[9][10]</cite></dd></div>
+              <div><dt>Industries</dt><dd>Consulting and audit firms, law enforcement and regulators, corporate security teams.</dd></div>
+              <div><dt>Career progression</dt><dd>Analyst → Senior Analyst / Specialist → Forensics Lead → Incident Response Manager. <cite>[9][12]</cite></dd></div>
+            </dl>
+          </article>
+          <article class="career">
+            <span class="num">03</span>
+            <h3>AI Security Analyst</h3>
+            <dl>
+              <div><dt>Main responsibilities</dt><dd>Assess AI and LLM systems for weaknesses such as prompt injection, data poisoning and unsafe deployments, and report fixes. <cite>[14][16]</cite></dd></div>
+              <div><dt>Technical skills</dt><dd>OWASP Top 10 for LLM Applications, MITRE ATLAS, NIST AI RMF, Python and ML frameworks. <cite>[14][15]</cite></dd></div>
+              <div><dt>Personal skills</dt><dd>Curiosity, research, writing findings that drive decisions.</dd></div>
+              <div><dt>Certifications</dt><dd>Still emerging; built on core security certifications plus AI training.</dd></div>
+              <div><dt>Industries</dt><dd>Tech companies, consulting, AI start-ups, any business deploying AI.</dd></div>
+              <div><dt>Career progression</dt><dd>Usually entered from cybersecurity or pentesting, then AI red teaming or AI security engineering. <cite>[15]</cite></dd></div>
+            </dl>
+          </article>
+        </div>
+
+        <div class="table rv">
+          <table>
+            <caption>How the three compare for me</caption>
+            <thead><tr><th>Factor</th><th>SOC Analyst</th><th>DFIR Analyst</th><th>AI Security Analyst</th></tr></thead>
+            <tbody>
+              <tr><td>Link to my FYP</td><td><strong>Direct</strong>: Splunk + Snort is SOC work</td><td>Partial: logs as evidence</td><td>Weak</td></tr>
+              <tr><td>Entry for fresh graduates</td><td><strong>Open</strong>: many L1 roles welcome graduates <cite>[3][5][6]</cite></td><td>Possible with coursework <cite>[9]</cite></td><td>Usually needs prior security experience <cite>[15]</cite></td></tr>
+              <tr><td>Uses my AI certificates</td><td>Some: AI is entering the SOC</td><td>Little</td><td>Most</td></tr>
+              <tr><td>Biggest gap for me</td><td>Incident response &amp; a security cert</td><td>Forensic tools</td><td>Python &amp; machine learning</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== c) SELECTED ===== -->
+    <section id="selected">
+      <div class="wrap">
+        <div class="head rv">
+          <p class="kicker">c · Selected career and relevance to network security</p>
+          <h2 class="h2">SOC Analyst: the network's<br /><em>first responder</em>.</h2>
+        </div>
+        <div class="sel">
+          <div class="why rv">
+            <h4>Why I selected it</h4>
+            <p>My final year project already does what a Tier 1 analyst does every day: collect logs, write correlation rules and watch a dashboard for attacks. Choosing this career means everything I build in CyberShield counts directly towards my first job. Several Malaysian employers even hire final-year students and fresh graduates into SOC roles <cite>[3][5]</cite>.</p>
+            <h4>How it relates to my interests</h4>
+            <p>I like finding out what happened. When my Snort sensor fires on a port scan, I want to trace it back and understand it. That curiosity is the core of alert triage.</p>
+            <h4>How it relates to my academic background</h4>
+            <p>Penetration Testing taught me how attackers work, so I know what their traffic looks like. Network Security and Operating Systems explain where the logs come from. Cryptography helps me understand encrypted traffic and authentication.</p>
+            <h4>What my service jobs gave me</h4>
+            <p>SOC work runs on shifts, SOPs and staying calm during a rush. I already did that at KFC and Zus Coffee, just with orders instead of alerts.</p>
+          </div>
+          <aside class="map rv">
+            <h4>Where network security lives in the role</h4>
+            <p>Responsibilities taken from SOC job ads <cite>[1][2][4]</cite>.</p>
+            <ol>
+              <li><i>01</i><span><b>Traffic monitoring</b>: reading IDS/IPS alerts (Snort, Suricata, Zeek) for scans, exploits and suspicious connections.</span></li>
+              <li><i>02</i><span><b>Log correlation</b>: joining firewall, server and endpoint logs in a SIEM to see the full attack.</span></li>
+              <li><i>03</i><span><b>Authentication attacks</b>: spotting brute-force and credential-stuffing patterns in logon events.</span></li>
+              <li><i>04</i><span><b>Indicators of compromise</b>: checking IPs, domains and hashes against threat intelligence.</span></li>
+              <li><i>05</i><span><b>Containment</b>: escalating so the network team can block an IP or isolate a host.</span></li>
+              <li><i>06</i><span><b>Reporting</b>: writing incident reports that meet company and legal obligations.</span></li>
+            </ol>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== d) FUTURE ===== -->
+    <section id="future">
+      <div class="wrap">
+        <div class="head rv">
+          <p class="kicker">d · Future prospects and emerging developments</p>
+          <h2 class="h2">The SOC of <em>2030</em><br />won't look like today's.</h2>
+        </div>
+        <div class="futures">
+          <article class="fut rv">
+            <span class="idx">i.</span>
+            <div><h3>AI inside the SOC</h3><p class="what">AI-driven security tools are moving into security operations, and senior analysts are increasingly expected to evaluate them <cite>[17]</cite>. AI systems themselves are also a new target, with prompt injection now ranked first in the OWASP Top 10 for LLM Applications <cite>[14]</cite>.</p></div>
+            <div class="impact">
+              <div><h5>How it changes the role</h5><p>Less manual sorting of noisy alerts, more judging whether the AI got it right, and defending AI systems as new assets.</p></div>
+              <div><h5>Skills that become important</h5><p>Understanding how AI tools reach decisions, and AI threat frameworks. My three Google AI certificates are a starting point.</p></div>
+            </div>
+          </article>
+          <article class="fut rv">
+            <span class="idx">ii.</span>
+            <div><h3>Automation &amp; SOAR</h3><p class="what">SOC job ads already list SOAR platforms, playbooks and scripting in Python or PowerShell, even for Tier 1 roles <cite>[1][2]</cite>.</p></div>
+            <div class="impact">
+              <div><h5>How it changes the role</h5><p>Repetitive triage steps become automated playbooks. Analysts who can write and tune automation will move ahead.</p></div>
+              <div><h5>Skills that become important</h5><p>Python scripting, APIs and playbook design.</p></div>
+            </div>
+          </article>
+          <article class="fut rv">
+            <span class="idx">iii.</span>
+            <div><h3>Malaysia's Cyber Security Act 2024</h3><p class="what">The Act covers National Critical Information Infrastructure sectors such as government, banking and finance and healthcare, and comes with regulations including the Cyber Security (Notification of Cyber Security Incident) Regulations 2024 <cite>[20]</cite>.</p></div>
+            <div class="impact">
+              <div><h5>How it changes the role</h5><p>Detecting an incident isn't the end. SOC teams must document and report it correctly and on time.</p></div>
+              <div><h5>Skills that become important</h5><p>Incident documentation, timelines, evidence handling and knowing the reporting rules.</p></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== e) SKILLS ===== -->
+    <section id="skills">
+      <div class="wrap">
+        <div class="head rv">
+          <p class="kicker">e · Transferable skills and competency gaps</p>
+          <h2 class="h2">Where I am vs.<br />where the job <em>starts</em>.</h2>
+        </div>
+
+        <div class="legend rv"><span>My current level</span><span>Level an entry SOC role expects</span></div>
+        <div class="meters rv">
+          <div class="meter"><div class="meter-top"><b>SIEM (Splunk)</b><span>Intermediate</span></div><div class="bar"><i style="--v:55%"></i><u style="left:60%"></u></div></div>
+          <div class="meter"><div class="meter-top"><b>IDS/IPS (Snort)</b><span>Intermediate</span></div><div class="bar"><i style="--v:50%"></i><u style="left:55%"></u></div></div>
+          <div class="meter"><div class="meter-top"><b>Attacker techniques (Kali)</b><span>Basic+</span></div><div class="bar"><i style="--v:45%"></i><u style="left:50%"></u></div></div>
+          <div class="meter"><div class="meter-top"><b>Windows log analysis</b><span>Basic</span></div><div class="bar"><i style="--v:35%"></i><u style="left:60%"></u></div></div>
+          <div class="meter"><div class="meter-top"><b>Incident response process</b><span>Beginner</span></div><div class="bar"><i style="--v:20%"></i><u style="left:55%"></u></div></div>
+          <div class="meter"><div class="meter-top"><b>Scripting (Python / PowerShell)</b><span>Beginner</span></div><div class="bar"><i style="--v:20%"></i><u style="left:45%"></u></div></div>
+          <div class="meter"><div class="meter-top"><b>MITRE ATT&amp;CK</b><span>Beginner</span></div><div class="bar"><i style="--v:15%"></i><u style="left:50%"></u></div></div>
+          <div class="meter"><div class="meter-top"><b>Working under pressure, SOPs</b><span>Strong</span></div><div class="bar"><i style="--v:80%"></i><u style="left:60%"></u></div></div>
+        </div>
+
+        <div class="table rv">
+          <table>
+            <thead><tr><th>Career requirement</th><th>My current capability</th><th>Evidence</th><th>Gap</th><th>Improvement needed</th></tr></thead>
+            <tbody>
+              <tr><td>SIEM operation (Splunk)</td><td>Intermediate (lab)</td><td>CyberShield: log collection, correlation rules, dashboard</td><td><span class="gap g1">Minor</span></td><td>Splunk Core Certified User; more SPL practice</td></tr>
+              <tr><td>IDS/IPS</td><td>Intermediate (lab)</td><td>Snort configured as the CyberShield sensor</td><td><span class="gap g1">Minor</span></td><td>Write and tune my own Snort rules; try Suricata</td></tr>
+              <tr><td>Windows event log analysis</td><td>Basic</td><td>Windows Server logs in CyberShield</td><td><span class="gap g2">Moderate</span></td><td>Learn key event IDs and practise investigations</td></tr>
+              <tr><td>Incident response &amp; playbooks</td><td>Beginner</td><td>Coursework only</td><td><span class="gap g3">Major</span></td><td>Write playbooks for my two lab scenarios; blue-team labs</td></tr>
+              <tr><td>Scripting (Python / PowerShell)</td><td>Beginner</td><td>Java in NetBeans; diploma web FYP</td><td><span class="gap g2">Moderate</span></td><td>Python scripts to enrich and summarise alerts</td></tr>
+              <tr><td>MITRE ATT&amp;CK &amp; threat intel</td><td>Beginner</td><td>Awareness from job ads</td><td><span class="gap g3">Major</span></td><td>Map CyberShield detections to ATT&amp;CK techniques</td></tr>
+              <tr><td>Security certification</td><td>None in security yet</td><td>Three Google AI certificates (Nov 2026)</td><td><span class="gap g3">Major</span></td><td>Security+, then CySA+</td></tr>
+              <tr><td>Shift work, SOPs, pressure</td><td>Strong</td><td>KFC (2021) and Zus Coffee (2023): SOP-based work at peak hours</td><td><span class="gap g0">None</span></td><td>Keep current</td></tr>
+              <tr><td>Communication &amp; teamwork</td><td>Good</td><td>Customer service; UniSZA futsal tournament team</td><td><span class="gap g1">Minor</span></td><td>Practise written incident reports</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="verdict rv">
+          <div><h4>Strongest transferable skills</h4><p>Hands-on Splunk and Snort from CyberShield, an attacker's view from penetration testing, and the discipline of SOP-driven shift work.</p></div>
+          <div><h4>Most important gap</h4><p>Incident response. I can make an alert fire, but I haven't yet practised what an analyst does after it fires.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== f) PLAN ===== -->
+    <section id="plan">
+      <div class="wrap">
+        <div class="head rv">
+          <p class="kicker">f · Personal career development plan</p>
+          <h2 class="h2">From lab to <em>shift</em><br />in 12 months.</h2>
+          <p class="dek">Every step closes a gap from section e and leaves evidence I can show.</p>
+        </div>
+        <div class="road">
+          <span class="road-fill"></span>
+          <div class="step rv"><span class="step-when">Now – Feb 2027</span>
+            <div class="step-card"><div><h5>Goal</h5><p class="goal">Get practical SOC experience</p><span class="closes">closes: incident response</span></div><div><h5>Action</h5><p>Apply for SOC internships. For example, Sangfor Malaysia's Security Analyst Engineer (SOC) internship accepts final-year students until 28 Feb 2027 <cite>[3]</cite>.</p></div><div><h5>Expected evidence</h5><p>Internship offer letter</p></div></div>
+          </div>
+          <div class="step rv"><span class="step-when">Jan – Mar 2027</span>
+            <div class="step-card"><div><h5>Goal</h5><p class="goal">Finish and measure CyberShield</p><span class="closes">closes: SIEM, IDS</span></div><div><h5>Action</h5><p>Run both attack scenarios repeatedly; record detection rate, false-positive rate and latency; publish a write-up.</p></div><div><h5>Expected evidence</h5><p>FYP report and results added to this portfolio</p></div></div>
+          </div>
+          <div class="step rv"><span class="step-when">Feb – Apr 2027</span>
+            <div class="step-card"><div><h5>Goal</h5><p class="goal">Prove my Splunk skills</p><span class="closes">closes: SIEM, certification</span></div><div><h5>Action</h5><p>Study for Splunk Core Certified User, the entry-level exam covering search, fields, alerts, lookups, reports and dashboards <cite>[18]</cite>.</p></div><div><h5>Expected evidence</h5><p>Splunk Core Certified User badge</p></div></div>
+          </div>
+          <div class="step rv"><span class="step-when">Apr – Jun 2027</span>
+            <div class="step-card"><div><h5>Goal</h5><p class="goal">Think like an analyst after the alert</p><span class="closes">closes: IR, ATT&amp;CK</span></div><div><h5>Action</h5><p>Map my CyberShield detections to MITRE ATT&amp;CK; write incident response playbooks for port scanning and brute force; complete blue-team practice labs every week.</p></div><div><h5>Expected evidence</h5><p>Two playbooks and an ATT&amp;CK mapping on GitHub</p></div></div>
+          </div>
+          <div class="step rv"><span class="step-when">Jun – Aug 2027</span>
+            <div class="step-card"><div><h5>Goal</h5><p class="goal">Start automating</p><span class="closes">closes: scripting</span></div><div><h5>Action</h5><p>Learn Python basics and write a script that pulls alerts from Splunk and builds a daily summary.</p></div><div><h5>Expected evidence</h5><p>Public GitHub repository</p></div></div>
+          </div>
+          <div class="step rv"><span class="step-when">Aug – Dec 2027</span>
+            <div class="step-card"><div><h5>Goal</h5><p class="goal">Earn a recognised security certification</p><span class="closes">closes: certification</span></div><div><h5>Action</h5><p>Study for and sit CompTIA Security+ (SY0-701) <cite>[21]</cite>.</p></div><div><h5>Expected evidence</h5><p>Security+ certificate</p></div></div>
+          </div>
+          <div class="step rv"><span class="step-when">Ongoing</span>
+            <div class="step-card"><div><h5>Goal</h5><p class="goal">Build a professional presence</p><span class="closes">closes: communication</span></div><div><h5>Action</h5><p>Post each milestone on LinkedIn; keep this portfolio updated; attend at least two security talks each semester.</p></div><div><h5>Expected evidence</h5><p>Active LinkedIn and portfolio</p></div></div>
+          </div>
+          <div class="step rv"><span class="step-when">2028</span>
+            <div class="step-card"><div><h5>Goal</h5><p class="goal">Grow beyond Tier 1</p><span class="closes">long-term</span></div><div><h5>Action</h5><p>Once working in a SOC, prepare for CompTIA CySA+, the analyst-focused certification <cite>[19]</cite>.</p></div><div><h5>Expected evidence</h5><p>CySA+ certificate</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== g) REFLECTION ===== -->
+    <section id="reflection">
+      <div class="wrap">
+        <div class="head rv">
+          <p class="kicker">g · Personal reflection</p>
+          <h2 class="h2">What this exploration<br /><em>taught me</em>.</h2>
+        </div>
+        <div class="qa rv">
+          <details open>
+            <summary><i>Q1</i>What did I learn about my selected career?</summary>
+            <p class="ans">I thought SOC work was mostly staring at screens. The job ads showed me it's structured work: triage, playbooks, escalation and reporting, usually on 24×7 shifts. I also learned that the exact tools in my FYP, Splunk and Snort, appear by name in real Malaysian job ads.</p>
+          </details>
+          <details>
+            <summary><i>Q2</i>How has my understanding of network security changed?</summary>
+            <p class="ans">I used to think network security meant blocking attacks. Building CyberShield and reading these sources taught me that detection matters just as much. You can't stop everything, so you need to see attacks quickly and respond. In Malaysia, the Cyber Security Act also makes reporting an incident a legal duty, not only a technical one.</p>
+          </details>
+          <details>
+            <summary><i>Q3</i>Which of my existing skills could help me enter this career?</summary>
+            <p class="ans">Hands-on Splunk and Snort from my FYP, the attacker's view from my penetration testing course, and something I didn't expect to count: years of following SOPs and staying calm at rush hour in food and beverage jobs. A SOC shift needs exactly that.</p>
+          </details>
+          <details>
+            <summary><i>Q4</i>What is my most important competency gap?</summary>
+            <p class="ans">Incident response. My lab is built to make the alert fire, but I haven't practised the investigation and response that come after it. I also don't have a security certification yet.</p>
+          </details>
+          <details>
+            <summary><i>Q5</i>What is the first action I'm committed to taking?</summary>
+            <p class="ans">Finishing the CyberShield evaluation with real numbers, while applying for SOC internships before the February 2027 deadlines.</p>
+          </details>
+        </div>
+        <div class="commit rv"><span>My first commitment</span><p>Measure CyberShield's detection rate, false positives and latency by March 2027, and apply for at least three SOC internships before 28 February 2027.</p></div>
+      </div>
+    </section>
+
+    <!-- ===== h) EVIDENCE ===== -->
+    <section id="evidence">
+      <div class="wrap">
+        <div class="head rv">
+          <p class="kicker">h · Supporting evidence and references</p>
+          <h2 class="h2">Evidence &amp; <em>sources</em>.</h2>
+        </div>
+        <div class="ev rv">
+          <a href="#projects"><small>Project</small><h4>CyberShield SIEM lab</h4><p>Degree FYP using Splunk, Snort, Kali Linux and Windows Server.</p></a>
+          <a href="#projects"><small>Project</small><h4>Book Donation Fund System</h4><p>Diploma FYP, a web-based management system.</p></a>
+          <div><small>Certificates</small><h4>Google AI certificates</h4><p>Google AI Essentials V1, Introduction to AI and Google AI Specialization (Nov 2026).</p></div>
+          <a href="https://www.linkedin.com/in/asyrafmalek" target="_blank" rel="noopener"><small>Profile</small><h4>LinkedIn ↗</h4><p>linkedin.com/in/asyrafmalek</p></a>
+          <div><small>Experience</small><h4>Service roles</h4><p>Barista, Zus Coffee Sunway Pinnacle (2023); crew, KFC Paradigm Mall (2021).</p></div>
+          <!-- TODO: add resume.pdf to the repo, then turn this into a link: <a href="resume.pdf" target="_blank" rel="noopener">…</a> -->
+          <div><small>CV</small><h4>Resume</h4><p>Available on request.</p></div>
+        </div>
+
+        <ol class="refs rv">
+          <li><span>Indeed Malaysia. (2026). <em>SOC Analyst</em>, Kuala Lumpur [Job advertisement]. <a href="https://malaysia.indeed.com/Soc-jobs-in-Malaysia" target="_blank" rel="noopener">malaysia.indeed.com</a></span></li>
+          <li><span>Vurke Inc. (2026). <em>SOC Analyst (Tier 1/2)</em>, Negeri Sembilan [Job advertisement]. <a href="https://www.careers-page.com/vurke-inc/job/RYYYX96R" target="_blank" rel="noopener">careers-page.com</a></span></li>
+          <li><span>Sangfor Malaysia via UM FSKTM Career Portal. (2026). <em>Security Analyst Engineer (SOC), internship</em> [Job advertisement]. <a href="https://careerportal.fsktm.um.edu.my/job/1587" target="_blank" rel="noopener">careerportal.fsktm.um.edu.my</a></span></li>
+          <li><span>DXC Technology Malaysia. (n.d.). <em>SOC Analyst – Level 1</em>, Cyberjaya [Graduate job]. <a href="https://ump.prosple.com/graduate-employers/dxc-technology-malaysia/jobs-internships/soc-analyst-level-1" target="_blank" rel="noopener">prosple.com</a></span></li>
+          <li><span>TechLab Security. (2026). <em>SOC L1 Analyst</em>, Selangor [Job advertisement]. <a href="https://www.jobleads.com/my/job/soc-l1-analyst--selangor--ed94e92fe539668902f8f1435914baf8a" target="_blank" rel="noopener">jobleads.com</a></span></li>
+          <li><span>SRKK Group. (2026). <em>Security Analyst</em>, Klang [Job advertisement]. <a href="https://boards.briohr.com/srkkgroupsdnbhd-3s23nh477c/details/69b76c0ccf8a563a219fb4a9" target="_blank" rel="noopener">boards.briohr.com</a></span></li>
+          <li><span>Michael Page Malaysia. (2026). <em>Cybersecurity Analyst – SOC L3</em> [Job advertisement]. <a href="https://www.michaelpage.com.my/job-detail/cybersecurity-analyst-soc-l3/ref/jn-062026-7037858" target="_blank" rel="noopener">michaelpage.com.my</a></span></li>
+          <li><span>Pluralsight. (n.d.). <em>What is an SOC analyst? Cybersecurity roles explained</em>. <a href="https://www.pluralsight.com/resources/blog/cybersecurity/soc-analyst-job-description" target="_blank" rel="noopener">pluralsight.com</a></span></li>
+          <li><span>Hiredly X. (2026). <em>Digital Forensic &amp; Incident Response Analyst</em>, Selangor [Job advertisement]. <a href="https://my.hiredly.com/jobs/jobs-malaysia-hiredly-x-job-digital-forensic-incident-response-analyst" target="_blank" rel="noopener">my.hiredly.com</a></span></li>
+          <li><span>Malaysia Competition Commission. (2024). <em>Research Assistant (Investigation &amp; Enforcement – Forensic)</em> [Job advertisement]. <a href="https://mycc.gov.my/sites/default/files/2024-09/MyCC%20Job%20Adv%20-RA_IED_FORENSIC_2024_FINAL_0.pdf" target="_blank" rel="noopener">mycc.gov.my</a></span></li>
+          <li><span>Nestlé Regional Service Centre Malaysia. (2026). <em>CyberSOC Digital Forensics Specialist</em>, Kuala Lumpur [Job advertisement]. <a href="https://www.jobleads.com/my/job/cybersoc-digital-forensics-specialist--kuala-lumpur--ec6832478d950a5253c7c0933779cf9ff" target="_blank" rel="noopener">jobleads.com</a></span></li>
+          <li><span>KPMG Malaysia. (2026). <em>Senior Associate / Assistant Manager – Cyber</em>, Petaling Jaya [Job advertisement]. <a href="https://www.foundit.my/job/trc-senior-associate-assistant-manager-cyber-petaling-jaya-kpmg-malaysia-petaling-jaya-35810879" target="_blank" rel="noopener">foundit.my</a></span></li>
+          <li><span>LGMS Berhad. (2026). <em>Digital Forensic Analyst</em>, Subang Jaya [Job advertisement]. <a href="https://www.foundit.my/job/digital-forensic-analyst-lgms-berhad-subang-jaya-36255223" target="_blank" rel="noopener">foundit.my</a></span></li>
+          <li><span>EC-Council University. (n.d.). <em>How to become an AI security engineer</em>. <a href="https://www.eccu.edu/blog/how-to-become-an-ai-security-engineer/" target="_blank" rel="noopener">eccu.edu</a></span></li>
+          <li><span>TechJack Solutions. (n.d.). <em>AI Security Specialist career guide</em>. <a href="https://techjacksolutions.com/careers/ai-careers/ai-security-specialist/" target="_blank" rel="noopener">techjacksolutions.com</a></span></li>
+          <li><span>Norman Alex. (2026). <em>Senior Cybersecurity Specialist – AI/LLM/GenAI Focus</em> [Job advertisement]. <a href="https://careers-page.com/normanalexjobs/job/QXR535R3" target="_blank" rel="noopener">careers-page.com</a></span></li>
+          <li><span>Wei, A. (2025). <em>3 critical cybersecurity roles for the AI-driven future</em>. Built In. <a href="https://builtin.com/articles/ai-driven-cybersecurity-roles" target="_blank" rel="noopener">builtin.com</a></span></li>
+          <li><span>Splunk. (n.d.). <em>Splunk Core Certified User</em> [Badge description]. Credly. <a href="https://credly.com/org/splunk/badge/splunk-core-certified-user" target="_blank" rel="noopener">credly.com</a></span></li>
+          <li><span>CompTIA. (n.d.). <em>Your next move: Security Operations Center (SOC) analyst</em>. <a href="https://www.comptia.org/en-za/blog/your-next-move-security-operations-center-soc-analyst/" target="_blank" rel="noopener">comptia.org</a></span></li>
+          <li><span>CMS. (2024). <em>Malaysia's new Cyber Security law takes effect</em>. <a href="https://cms.law/en/int/blogs/law-now-blog/malaysia-s-new-cyber-security-law-takes-effect" target="_blank" rel="noopener">cms.law</a></span></li>
+          <li><span>CompTIA. (2023). <em>Security+ (SY0-701) certification</em>. <a href="https://www.comptia.org/en/certifications/security/v7/" target="_blank" rel="noopener">comptia.org</a></span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <p class="kicker rv">Contact</p>
+        <h2 class="h2 rv">Got an alert<br />that needs <em>triage</em>?</h2>
+        <p class="dek rv">I'm looking for a cybersecurity internship where I can put CyberShield into practice.</p>
+        <div class="cta rv">
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=asyerafmalek67@gmail.com" target="_blank" rel="noopener" class="btn btn-ink">Email me →</a>
+          <a href="https://www.linkedin.com/in/asyrafmalek" target="_blank" rel="noopener" class="btn btn-line">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+    <footer class="wrap foot">
+      <span>© <span id="year"></span> Muhammad Asyraf Bin Abd Malek</span>
+      <span>CSA30203 · Individual e-Portfolio · Built from scratch</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
